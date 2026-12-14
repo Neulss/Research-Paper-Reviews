@@ -22,7 +22,7 @@
 - Maity, Sun, and Banerjee | JMLR 2022
 - 발제일: 2026.11.26
 - 주요 내용: 지도·비지도 환경에서의 미니맥스 수렴률과 소스 클래스 불균형이 타깃 분류 성능에 미치는 영향
-- [논문 리뷰](./01_Label_Shift/2022_Minimax_Optimal/README.md) | [발제 자료](./01_Label_Shift/2022_Minimax_Optimal/presentation.pdf)
+- [논문 리뷰](./01_Label_Shift/2022_Minimax_Optimal/README.md) | [발제 자료](./01_Label_Shift/2022_Minimax_Optimal/261126_presentation.pdf)
 
 ### 02. Model Monitoring
 
@@ -31,7 +31,7 @@
 - Białek et al. | NeurIPS 2025
 - 발제일: 2026.12.03
 - 주요 내용: 공변량 시프트 환경에서 타깃 라벨 없이 고정된 분류기의 예측 성능을 추정하는 PAPE 방법론
-- [논문 리뷰](./02_Model_Monitoring/2025_PAPE/README.md) | [발제 자료](./02_Model_Monitoring/2025_PAPE/presentation.pdf)
+- [논문 리뷰](./02_Model_Monitoring/2025_PAPE/README.md) | [발제 자료](./02_Model_Monitoring/2025_PAPE/261203_presentation.pdf)
 
 ## 참고 사항
 
