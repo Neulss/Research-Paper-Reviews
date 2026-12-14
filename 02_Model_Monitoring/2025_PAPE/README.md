@@ -6,6 +6,7 @@
 - 저자: Białek, Kivimäki, Kuberski, and Perrakis
 - 학회: NeurIPS 2025
 - 발제일: 2026.12.03
+- [논문 원문](https://arxiv.org/abs/2401.08348)
 - [발제 자료 PDF](./presentation.pdf)
 
 ## 연구 배경
